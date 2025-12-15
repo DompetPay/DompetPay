@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Welcome to DompetPay!
 
-<!--
-**DompetPay/DompetPay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thank you for checking out **DompetPay**, a self-hosted, plugin-based payment automation platform — built for developers, startups, and businesses that value freedom and control. 🚀
 
-Here are some ideas to get you started:
+We're glad you're here! This repository contains tools, plugins, and resources to help you extend and customize DompetPay just like WordPress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 What You Can Do:
+- Explore community-built modules
+- Submit issues, improvements, or feature requests
+- Join the community based payment automation ecosystem
+
+## 📚 Official Documentation
+Get started building your own DompetPay plugin or integration:  
+🔗 https://dompetpay.readme.io
+
+## 🤝 Contribute
+Let’s build something powerful — together!
+
+Made with ❤️ by the **DompetPay** Team  
+Powered by [Flobamora Solusi Digital](https://www.flobamora.id/)
